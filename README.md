@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-  <a href="#what-it-does">What it does</a> ·
+  <a href="#what-it-does">What it does..</a> ·
   <a href="#install">Install</a> ·
   <a href="#features">Features</a> ·
   <a href="#themes">Themes</a> ·
